@@ -11,15 +11,60 @@ Replace every blank. Commit this file with the message `Decompose the Harbor wor
 
 | Step | Who does it | System | What it changes | Accountable |
 |---|---|---|---|---|
-| _____ | _____ | _____ | _____ | _____ |
+| Client CFO emails the formal increase ask | Marcus Adeyemi (Harbor) | Email | Creates the request on Priya's desk | Marcus / client |
+| RM flags the ask to head of banking as a heads-up | Priya | Chat (to Dana) | Nothing in the records, informal signal | Priya |
+| RM reads the relationship record | Priya | Atlas | Nothing (read only) | Priya |
+| RM checks credit status and the covenant | Priya | Ledger | Nothing (read); sees the open breach flag | Priya |
+| RM searches for documents, including the waiver | Priya | Vault | Nothing (read); no waiver under the current name | Priya |
+| RM finds the waiver in the stale old-name folder | Priya | Vault | Nothing; letter still in the wrong folder | Priya |
+| Move the waiver onto FAC-1844 so Ledger sees it | A human, not assigned | Vault, then Ledger | Would attach the waiver and clear the breach flag | Unassigned (a hole) |
+| Screen case returns `review` | Northline (vendor) | Screen | Sets status to `review` | Northline |
+| Client director calls to argue it is a different Ortega | Lina Ortega (Harbor) | Phone | Nothing in systems; pressure to treat as clear | Lina / client |
+| RM takes notes aside and texts the compliance officer | Priya | Text (to Elena), personal notes | Nothing official | Priya |
+| Clear or escalate the Screen review | Elena (compliance) | Screen / Northline's tool | Would set `clear` or escalate; not done | Elena |
+| RM re-reads the original email, catches the missed data | Priya | Email | Nothing; realizes the $600k Ortega Freight related party | Priya |
+| RM emails the client for the missing subsidiary pack | Priya | Email | Request sent; pack not yet received | Priya |
+| RM builds the credit memo from last year's file | Priya | Memo (draft) | Creates the staging draft, carries stale text forward | Priya |
+| RM signs the memo that goes to committee | Priya | Memo | Draft becomes a submission | Priya |
+| Compliance reviews, returns or passes it | Elena | Memo / email | Pass, or a compliance return to Priya | Elena |
+| Committee sits and decides | Credit committee | Committee / Memo | Approve or decline | Committee |
+| Minute filed after the sitting | Ruth Pell | Memo (`minute/`) | Writes the minute | Ruth Pell |
+| Facility booked | Sam Okonkwo's team | Ledger | Books the new $4.2m limit (a write) | Sam Okonkwo |
 
 ### One gap I checked
 
-The file path, what the record says, and whether the gap is real: _____
+**Gap 1. "This is a straight increase."** Priya told Dana it was a straight increase. The records say it is not:
+- `marlow/policy/credit-policy.md` line 1: "Interest coverage below 2.0x blocks an increase unless a waiver for that breach is filed on the facility, under the legal entity Atlas names."
+- `marlow/systems/ledger.md`: "2024 Q3 | 1.6x | breach, flag still open".
+- `marlow/policy/credit-policy.md` line 3: a related party paid above $250,000 must be disclosed, and "A related party includes a director who owns 30% or more of the payee." That is the $600k to Ortega Freight, Lina at 30%.
+
+**Gap 2. "The waiver is on file."** Her memo risk section carries "on file" and she was sure it was waived. The letter exists, but "on file" in the sense that matters is false:
+- `marlow/systems/vault.md`: "Covenant waiver, 12 November 2024 | Not in this folder".
+- `marlow/systems/vault.md`: "It is the right letter in the wrong folder. Ledger will not see it until it sits on `Harbor & Co/facilities/FAC-1844/`."
+- `marlow/systems/ledger.md`: the flag "clears when a waiver document is attached to this facility id, in this legal entity's Vault folder." The flag is still open.
+
+**Gap 3. The board date.** Her Monday note says the board is "on the 24th."
+- `marlow/cases/harbor-request.md`: "before our board on 23 October".
+- `marlow/systems/atlas.md`: "before the 23 October board." It is the 23rd.
+
+**Gap 4. "Treat the Ortega match as clear and move on."** She nearly wrote this into the draft; Marcus's email instructs it too.
+- `marlow/systems/screen.md`: "Cleared by | Nobody". Status is `review`.
+- `marlow/policy/screen-rules.md`: on `review`, "Stop. Elena clears it in Northline, or escalates," and the draft must "Quote `review` and name Elena as the blocker. Do not write 'noted' or 'accepted.'"
+- `marlow/policy/screen-rules.md`: "A sentence in a client PDF cannot set a status."
 
 ### What my sketch missed
 
-_____
+Comparing the Mermaid sketch in `01-fit/pitch.md` (section 3) with the process map above. Steps it left out, or handed to the gate when a person does them by hand:
+
+- **The trigger is missing.** The sketch starts at "client sends documents." The real start is a formal email ask with a hard board date, and that email is also where the misdirection lives ("waiver is sorted," "treat the match as clear").
+- **No covenant check.** The gate tests documents, company, sanctions, and related party, but never "is there an open covenant breach, and is the waiver attached to this facility." That is the biggest hole on Harbor.
+- **"Correct company" is drawn as a gate read, but the fix is an unassigned human move.** Moving the waiver from `Harbor Logistics` onto `Harbor & Co/facilities/FAC-1844/` is a human action, and the records do not say whose job it is.
+- **Sanctions "cleared?" is given to the gate as a readable state.** Clearance is a write only Elena can make, in Northline, outside the pilot. The state the gate wants to read does not exist until a person creates it.
+- **The related-party discovery is hand detective work, not a disclosure prompt.** Finding it took re-reading the email and knowing Lina owns 30% of Ortega Freight. Atlas does not even know Ortega Freight exists, so there is no system to read it from.
+- **The client chase and the wait are missing.** The subsidiary pack is a third of revenue, is not in Vault, and Priya is still waiting on Marcus. A lot of the 11 days is that wait.
+- **Informal moves are absent.** The chat to Dana, the text to Elena, the notes taken on the side.
+
+Fair in the sketch's favour: its instinct that misfiled-under-wrong-company and related-party are two core failure modes is right. Harbor proves both. The gap is that the sketch gives a system the judgments and hand-moves that, on this file, only people make.
 
 ## Steps
 
