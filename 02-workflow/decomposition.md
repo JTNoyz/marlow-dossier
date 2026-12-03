@@ -70,7 +70,25 @@ Fair in the sketch's favour: its instinct that misfiled-under-wrong-company and 
 
 | Step | Mark | Why |
 |---|---|---|
-| _____ | Delete, Human or Automate | _____ |
+| 1. Client CFO emails the formal increase ask | Human | Client's own action, outside Marlow, not ours to automate |
+| 2. RM flags the ask to Dana (chat) | Human | Informal heads-up to the sponsor, a person's call |
+| 3. RM reads the relationship record (Atlas) | Automate | Pure lookup, no judgment, safe to undo |
+| 4. RM checks credit status and covenant (Ledger) | Automate | Pure read of covenant status, no judgment |
+| 5. RM searches for documents (Vault) | Automate | Pure search, no judgment |
+| 6. RM finds the waiver in the stale folder (Vault) | Automate | Surfacing a search result, no judgment |
+| 7. Move the waiver onto FAC-1844 | Human | Moving it clears the breach flag; the record says this is a human action |
+| 8. Screen case returns `review` (Northline) | Human | Vendor sets the status, outside the pilot, not ours to automate |
+| 9. Client director calls about the Ortega match | Human | Client's phone call, a person's action |
+| 10. RM takes notes aside and texts compliance | Automate | Notifying compliance can be a system action, low cost, reversible |
+| 11. Clear or escalate the Screen review (Elena) | Human | Elena's sign-off, a write outside the pilot |
+| 12. RM re-reads the email, catches the missed data | Automate | Payee and amount can be extracted against a fixed policy rule |
+| 13. RM emails the client for the subsidiary pack | Automate | The missing pack can be detected against policy and the chase drafted |
+| 14. RM builds the memo draft | Automate | Assembling the draft is the pilot's job; judgment, so an AI step, gated by the signature |
+| 15. RM signs the memo to committee | Human | The human gate before committee |
+| 16. Compliance reviews, returns or passes it (Elena) | Human | Compliance judgment, Elena decides pass or return |
+| 17. Committee sits and decides | Human | The credit decision itself |
+| 18. Minute filed after the sitting (Ruth) | Human | Official record of a human decision; booking depends on it |
+| 19. Facility booked (Sam) | Human | Irreversible money movement, not in the pilot, only after the minute |
 
 ## Scores
 
