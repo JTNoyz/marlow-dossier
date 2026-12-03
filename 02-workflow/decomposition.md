@@ -96,11 +96,18 @@ A tick means the step scores high on that question.
 
 | Step | How often | What it costs today | How easily it’s fixed | Can you read the data | Who would use it | Highs |
 |---|---|---|---|---|---|---|
-| _____ | | | | | | _____ |
+| 3. Read Atlas | | | ✓ | ✓ | ✓ | 3 |
+| 4. Read Ledger | | | ✓ | ✓ | ✓ | 3 |
+| 5. Search Vault | | ✓ | ✓ | ✓ | ✓ | 4 |
+| 6. Find waiver in stale folder | | ✓ | | ✓ | ✓ | 3 |
+| 10. Notes aside + text compliance | | | | | ✓ | 1 |
+| 12. Catch the related party | | ✓ | | | ✓ | 2 |
+| 13. Email client for the pack | | ✓ | | | ✓ | 2 |
+| 14. Build the memo draft | | ✓ | ✓ | ✓ | ✓ | 4 |
 
 ## The step to build first
 
-_____
+Step 5, the Vault document and wrong-entity check. It hits a major pain point: the two biggest return reasons, missing document (14 of 30) and wrong-entity filing (9 of 30). It is lower risk and lower weight than building the whole memo draft, which would lean on the other disjointed steps that this step would not repair. It surfaces the hole rather than acting on it, since `vault.lookup` reports the folder and the wrong-entity flag but does not move files.
 
 ## Success agreement
 
