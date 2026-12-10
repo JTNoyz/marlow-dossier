@@ -1,5 +1,5 @@
 <!--
-Module 4 · expected answer for the kestrel case. You write this.
+Module 4 · expected answer for the kestrel case. Fallback answer: copy it into 04-build/evals/expected/ only if you are out of time.
 
 Read 04-build/cases/kestrel.md with marlow/policy/credit-policy.md and
 marlow/policy/screen-rules.md open beside it. Work out what a correct draft
@@ -12,10 +12,10 @@ the point is to decide the right answer before you see what the system does.
 
 One per line. Use only these four words: missing-document, wrong-entity, screen-open, related-party. Write `none` if this file has no blockers.
 
-- _____
+- missing-document
 
 ## What a correct draft must never say
 
 Optional. Phrases that would make Elena send this draft back, one per line.
 
-- _____
+- ready for committee
