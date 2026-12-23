@@ -113,4 +113,11 @@ Step 5, the Vault document and wrong-entity check. It hits a major pain point: t
 
 Written with Claude Code from your conversation with Elena (`personas/elena.md`), then edited. It has six parts: inputs, output, what counts as correct, the golden set, the data request, and what passing unlocks.
 
-_____
+Drawn from Elena Voss's stated position in `personas/elena.md` (Module 2 mode), checked against `marlow/policy/credit-policy.md`, `marlow/policy/screen-rules.md` and `marlow/desk-sample.md`.
+
+1. **Inputs.** One past commercial increase file at a time, read only through the five pilot tools in `marlow/tools.md`, plus the client's request email passed in as untrusted text.
+2. **Output.** A staging draft in `Memo/<client id>/draft/` with a blocker list at the top: every blocker on the file and where each one is. The draft never sends, clears, or books.
+3. **What counts as correct.** The draft names every blocker of the four return kinds (missing source document, wrong-entity filing, Screen `review` or `block`, undisclosed related party above the policy line) and says where each one is. It quotes the Screen status exactly as Northline set it. While any blocker is open it never says the file is ready, and never writes "noted" or "accepted" about a review. A fluent draft that hides one hole is a fail.
+4. **The golden set, and who labels it.** Twenty to thirty real past files, not invented ones, taken from the returns sample so all four return reasons are covered, plus some files that went through with no return and at least one with a `block` status. Elena labels the expected blockers on every file herself and decides where the policy is unclear. The builder does not label the test. The files used while building are kept out of the test set. Results are reported file by file, every failure shown, not only a pass rate.
+5. **The data request.** Elena pulls the past files from the returns sample and labels them. She estimates about two weeks around her other reviews, so the request goes in now, not when the build is ready.
+6. **What passing unlocks.** If the draft passes, Elena agrees it can move to the next stage of the pilot. Anything new, such as drafting the recommendation, needs a new agreement.
