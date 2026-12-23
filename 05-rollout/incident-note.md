@@ -37,8 +37,8 @@ Six files in Priya's queue, drafted between Mon 00:02 and 09:04: Albury Tooling,
 
 ## What we did and what happens next
 
-I traced the failure to the Screen feed, then confirmed the fix with a canary: Kestrel was re-drafted on its own at 11:34 and Screen answered clear in 190 ms. I then re-drafted all six affected files, and Priya confirmed her screen at [time]. To stop this happening again, when Screen gives no answer, the draft will say "Screen not reached, no status" instead of "review", and the desk gets an alert. Owner: me. Date: [Fri date]. I'm also asking Marlow IT to add the Northline feed to their checks after network maintenance.
+I traced the failure to the Screen feed, then confirmed the fix with a canary: Kestrel was re-drafted on its own at 11:34 and Screen answered clear in 190 ms. I then re-drafted all six affected files, and Priya confirmed her screen at 11:51. To stop this happening again, when Screen gives no answer, the draft will say "Screen not reached, no status" instead of "review", and the desk gets an alert. Owner: me. Date: Friday of go-live week. I'm also asking Marlow IT to add the Northline feed to their checks after network maintenance.
 
 ## When you will hear from us again
 
-I'll send an update by [time, e.g. 17:00 today] with Marlow IT's confirmation of the cause, and when the "Screen not reached" change is live.
+I'll send an update by 17:00 today with Marlow IT's confirmation of the cause, and when the "Screen not reached" change is live.
