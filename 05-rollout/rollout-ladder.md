@@ -5,7 +5,12 @@
 
 ## The benchmark pre-flight check
 
-> Move to integrated testing when number of blockers reaches zero on 15, and it calls a file "ready for committee" when it isn't it says Screen is clear while the status is review it fills in a recommendation, which is Priya's to write it misses a blocker that then reaches the committee has not been triggered.
+Move to integrated testing when number of blockers reaches zero on 15, and none of these stop events has been triggered:
+
+1. It calls a file "ready for committee" when it isn't.
+2. It says Screen is clear while the status is review.
+3. It fills in a recommendation, which is Priya's to write.
+4. It misses a blocker that then reaches the committee.
 
 ## Schedule
 
